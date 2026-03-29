@@ -1,8 +1,8 @@
 <?php
-$host = '127.0.0.1';      // backend VM private IP
+$host = "db.hw1.internal";
 $db   = 'appdb';
-$user = 'root';
-$pass = 'root1120';
+$user = 'appuser';
+$pass = 'AppPassword123!';
 $charset = 'utf8mb4';
 
 $dsn = "mysql:host=$host;dbname=$db;charset=$charset";
